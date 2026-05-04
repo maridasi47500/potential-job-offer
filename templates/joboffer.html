@@ -1,0 +1,45 @@
+<a href="/">welcome</a><h1>Détails de l'offre {{offer["title"]}} {{offer["source"]}} {{offer["cityname"]}} {{offer["sectorname"]}}</h1>
+ <h2>Skills accessibles selon la base SQL</h2>
+
+        <ul>
+        {% for skill in skills %}
+            <li>
+                    {{ skill.skill.name }}
+            </li>
+        {% endfor %}
+<h2>Lettre de motivation</h2>
+<p>
+Objet : Contribution des talents numériques au développement de la région Guyane
+
+</p>
+    <h2>Lettre de motivation automatique</h2>
+
+    <p><strong>Objet :</strong> Candidature au poste de {{ offer["title"] }} – Contribution au développement numérique de la Guyane</p>
+
+    <p>
+    Madame, Monsieur,<br><br>
+
+    Actuellement basé(e) à {{ offer["cityname"] }}, je souhaite vous proposer ma candidature pour le poste de 
+    <strong>{{ offer["title"] }}</strong> au sein du secteur <strong>{{ offer["sectorname"] }}</strong>.  
+    La région Guyane connaît une évolution numérique importante, et je souhaite mettre mes compétences au service de ce développement.
+    </p>
+
+    <p>
+    Les compétences que je mobilise au quotidien – 
+        {% for skill in skills %}
+                    {{ skill.skill.name }}{% if not loop.last %}, {% endif %}
+        {% endfor %}
+    – correspondent directement aux besoins exprimés dans votre offre publiée via {{ offer["source"] }}.
+    </p>
+
+    <p>
+    Travailler sur des projets numériques en Guyane représente pour moi une opportunité de contribuer à la modernisation des services, 
+    au renforcement des infrastructures locales et à l’accompagnement des acteurs économiques de {{ offer["cityname"] }}.
+    </p>
+
+    <p>
+    Je serais ravi(e) de pouvoir échanger avec vous afin de vous présenter plus en détail ma motivation et ma vision du développement numérique régional.
+    </p>
+
+    <p>Cordialement,<br>
+    Votre candidat(e)</p>

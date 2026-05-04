@@ -1,0 +1,23 @@
+<a href="/">welcome</a>       
+ <h2>Liens accessibles selon la base SQL</h2>
+
+        <ul>
+        {% for offer in offers %}
+            <li>
+                <a href="/job/{{ offer.id }}/user/1/mindset">
+                    Mindset pour {{ offer.title }} — {{ offer.source }}
+                </a>
+            </li>
+        {% endfor %}
+<h2>Lettre de motivation</h2>
+<p>
+Objet : Contribution des talents numériques au développement de la région Guyane
+
+Madame, Monsieur,
+
+À travers la ville de Cayenne et les principaux secteurs numériques de la région Guyane, nos utilisateurs mettent déjà leurs compétences au service du développement local. Les profils que nous accompagnons combinent des compétences techniques en informatique (développement Python, administration de bases de données, gestion de systèmes d’information) et des qualités personnelles telles que la confiance en soi, un locus de contrôle interne et une forte capacité d’acceptation de l’ambiguïté.
+
+En lien direct avec les offres d’emploi du secteur informatique publiées à Cayenne – qu’elles proviennent de plateformes comme Indeed, Job Leads (marché), Job Interim Guyane, Cyphoma ou encore Radio Job & Musik – ces utilisateurs mobilisent leurs skills pour répondre aux besoins concrets des entreprises locales : modernisation des outils, sécurisation des données, amélioration des services numériques destinés aux habitants de la région.
+
+
+</p>
